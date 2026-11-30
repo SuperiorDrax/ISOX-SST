@@ -12,7 +12,7 @@ def tuple_div(x1, x2):
 class ISOX(nn.Module):
     def __init__(
             self,
-            input_time: int = 8,
+            input_time: int = 6,
             var_type_num: tuple[int, int, int] = (20, 9, 3),
             output_num: int = 1,
             padded_data_size: tuple[int, int] = (76, 144),
@@ -24,7 +24,7 @@ class ISOX(nn.Module):
             f_adj: torch.Tensor = None,
             b_adj: torch.Tensor = None,
             order: int = 2,
-            integration_time: float = 0.5,
+            integration_time: float = 0.4,
     ):
         super().__init__()
         self.input_time = input_time
