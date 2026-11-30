@@ -24,7 +24,7 @@ class ISOX(nn.Module):
             f_adj: torch.Tensor = None,
             b_adj: torch.Tensor = None,
             order: int = 2,
-            integration_time: float = 0.5,
+            integration_time: float = 0.4,
     ):
         super().__init__()
         self.input_time = input_time
